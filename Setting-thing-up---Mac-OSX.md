@@ -25,7 +25,7 @@ Start redis server (database), in your terminal enter:
 
 Run interactive installation:
 
-`node app.js --setup`
+`./nodebb setup`
 
 Run the webserver by:
 
