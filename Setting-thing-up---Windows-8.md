@@ -31,6 +31,10 @@ C:\Program Files (x86)\Redis\StartRedisServer.cmd
 
 or you can just find it from start menu "StartRedisServer"
 
+Run interactive installation:
+
+`node app.js --setup`
+
 After the installation, run
 
 `node app.js`
