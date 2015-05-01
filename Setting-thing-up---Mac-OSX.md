@@ -23,6 +23,10 @@ Start redis server (database), in your terminal enter:
 
 `redis-server`
 
+Run interactive installation:
+
+`node app.js --setup`
+
 Run the webserver by:
 
 `node app`
